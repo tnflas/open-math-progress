@@ -5642,5 +5642,935 @@
     "id": "OMP-e04feedc33991309",
     "potential_duplicates": [],
     "title": "Do continuous polynomial roots have weak endpoint derivative regularity?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c25b5502944bc2bc",
+    "potential_duplicates": [],
+    "title": "The sharp planar Pleijel constant"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-e5922076f6f429e7",
+    "potential_duplicates": [],
+    "title": "Bareket's conjecture for simply connected planar domains"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-5a42f5ccda10fed7",
+    "potential_duplicates": [],
+    "title": "The Robin eigenvalue ratio at fixed volume"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f0f123e643d17250",
+    "potential_duplicates": [],
+    "title": "Is the matrix-multiplication exponent two?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-3ffff5e4fd13da70",
+    "potential_duplicates": [],
+    "title": "Deterministic pseudospectral shattering in nearly cubic time"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-cba0e7de2f3687d5",
+    "potential_duplicates": [],
+    "title": "Is there a uniform polynomial bound for three commuting contractions?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-5b590c145dff9e4b",
+    "potential_duplicates": [],
+    "title": "Solenoidal injectivity of the geodesic ray transform on 2-tensors"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-0fe1413d3010fb48",
+    "potential_duplicates": [],
+    "title": "Large-data global smoothness for the spatially inhomogeneous Boltzmann equation"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-8241202c12f15a31",
+    "potential_duplicates": [],
+    "title": "Bressan's logarithmic lower bound on the cost of mixing"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-41efb7dc772b2541",
+    "potential_duplicates": [],
+    "title": "Does an indicator Gabor basis force tiling and spectrality?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1616fa972ab13591",
+    "potential_duplicates": [],
+    "title": "Baur’s high-field disk conjecture for all higher eigenvalues"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-7b750717dd23eb49",
+    "potential_duplicates": [],
+    "title": "Positive metric entropy for billiards arbitrarily close to an ellipse"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-0839fb8d42154a49",
+    "potential_duplicates": [],
+    "title": "Concentration of eikonal entropy production on jump curves"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-eba94cd77bfc5e06",
+    "potential_duplicates": [],
+    "title": "Multiplicity one at planar network singularities"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-dc9809f3e79068c7",
+    "potential_duplicates": [],
+    "title": "Uniqueness of the limiting shape at a network singularity"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-ecbd62df3be97688",
+    "potential_duplicates": [],
+    "title": "Sharp enstrophy-limited heat transport in two dimensions"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-b79cf7fc5ab91b33",
+    "potential_duplicates": [],
+    "title": "A stationary isotropic gas of freely moving non-colliding disks"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-6218ca2ddc4325c5",
+    "potential_duplicates": [],
+    "title": "The density conjecture for activated random walk on the square lattice"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d34222e7b1d10456",
+    "potential_duplicates": [],
+    "title": "Pathwise uniqueness at the three-quarter Hölder threshold"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a862d2738d93739a",
+    "potential_duplicates": [],
+    "title": "Are all totally integrable outer-length billiards ellipses?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c89a6c0a7460f462",
+    "potential_duplicates": [],
+    "title": "A diameter bound for diffusion to uniform equilibrium"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-cf821699018c132c",
+    "potential_duplicates": [],
+    "title": "Weak survival of the contact process on nonamenable Cayley graphs"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-686ae44c58620c57",
+    "potential_duplicates": [],
+    "title": "Global attraction for Wright-type delayed feedback"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a86e357beda5fa70",
+    "potential_duplicates": [],
+    "title": "Self-sustained oscillations in the full voltage–conductance neuron equation"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a4adb2aef428ec53",
+    "potential_duplicates": [],
+    "title": "Polynomial anisotropic minimal graphs in dimensions four and five"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-3d1c55e476d93afc",
+    "potential_duplicates": [],
+    "title": "The sharp first Steklov eigenvalue with fixed boundary area"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-7242f36eedfbc006",
+    "potential_duplicates": [],
+    "title": "The Weinstock inequality for convex domains in a sphere"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-4608547bcc75e311",
+    "potential_duplicates": [],
+    "title": "Bourgain–Spencer accuracy for random elliptic media at finite contrast"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f768507024f80675",
+    "potential_duplicates": [],
+    "title": "Global quadratic reaction–diffusion systems with general transport noise"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f9445b80fc00df67",
+    "potential_duplicates": [],
+    "title": "Optimal nonlocal obstacle regularity with a minimally smooth obstacle"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-2a6860fcedf731c6",
+    "potential_duplicates": [],
+    "title": "Instantaneous spreading for fractional-pressure flow in several dimensions"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-b142f71905172a3e",
+    "potential_duplicates": [],
+    "title": "Uniqueness of all weak dual solutions of fractional porous-medium flow"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-e38c041fd3d3beb4",
+    "potential_duplicates": [],
+    "title": "Automatic conservation laws for renormalized nonlinear diffusion"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-b7a5ac5b2cdaea41",
+    "potential_duplicates": [],
+    "title": "Global attraction for complex-balanced reaction–diffusion with boundary equilibria"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-242befc1ad1df087",
+    "potential_duplicates": [],
+    "title": "Minimax entropy estimation beyond two derivatives"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-06049efde299df62",
+    "potential_duplicates": [],
+    "title": "Global uniqueness of fine-mesh semilinear Galerkin solutions"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-27e3492c1470df97",
+    "potential_duplicates": [],
+    "title": "Whitney extension with a 2^D test threshold and single-exponential loss"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-0d55cc3aa2c6e9e3",
+    "potential_duplicates": [],
+    "title": "Classifying Gaussian models with rational maximum-likelihood estimators"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-cae58a5121912ce0",
+    "potential_duplicates": [],
+    "title": "Low-degree convergence of relaxed minimal-deformation surface elements"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1bb231d6a29e3915",
+    "potential_duplicates": [],
+    "title": "Optimal stable manifold widths of Besov balls"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-2ed801e8959f977c",
+    "potential_duplicates": [],
+    "title": "Bounded weakening for constrained invertibility"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-8f7bb3210360a740",
+    "potential_duplicates": [],
+    "title": "Optimal cubature error with small mixed smoothness"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-8403468f675d9f45",
+    "potential_duplicates": [],
+    "title": "Unbounded chromatic number of associahedron graphs"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c2cd9dce6e68cd80",
+    "potential_duplicates": [],
+    "title": "Unimodal connectivity by 2–3 and 3–2 Pachner moves"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-fe4bdcc5e317045d",
+    "potential_duplicates": [],
+    "title": "Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f7c25d09f2cb204a",
+    "potential_duplicates": [],
+    "title": "BFGS convergence for a quadratic plus an absolute value"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-b97d1590ffa48118",
+    "potential_duplicates": [],
+    "title": "Intermediate-time recovery of the physical measure under deterministic rounding"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c8c320c8262ad3bb",
+    "potential_duplicates": [],
+    "title": "A degree-two spectral gap for Brownian energy exchange"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-dcac5b438b7b0031",
+    "potential_duplicates": [],
+    "title": "A multimarginal Minty converse"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f9534dd36dfc1af3",
+    "potential_duplicates": [],
+    "title": "Does the standard Nelder–Mead method always converge on x²+y²?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-29f5ffa02c315dfa",
+    "potential_duplicates": [],
+    "title": "Classifying Costas polynomials over extension fields"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-b6c9307063a3cd7e",
+    "potential_duplicates": [],
+    "title": "A limiting law for maximal persistence in random clique complexes"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-74d74916d239ef8d",
+    "potential_duplicates": [],
+    "title": "Global convergence of the simple CRDT conformal-mapping iteration"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1b39b8ef623f4d8d",
+    "potential_duplicates": [],
+    "title": "Sharp uniform approximation widths for small mixed Hölder smoothness"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-5f8c55cc0fb1dcf9",
+    "potential_duplicates": [],
+    "title": "Does Cameron–Martin coercivity ensure a strong posterior mode?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-4e810bd18bc1f304",
+    "potential_duplicates": [],
+    "title": "Harmonic-prior predictive dominance with unknown variance"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-9d46a9a97796743d",
+    "potential_duplicates": [],
+    "title": "Do nearest-point strata of finitely many convex sites have finitely many components?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-61e7128d50570a53",
+    "potential_duplicates": [],
+    "title": "Can bounded complementary components of balls be controlled uniformly under nonnegative Ricci curvature?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-07a4bd4305d3a245",
+    "potential_duplicates": [],
+    "title": "An integrable weak gradient for the uncentered cube maximal function"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-28a568348cb59e03",
+    "potential_duplicates": [],
+    "title": "Diagonal concavity for sums of elementary symmetric polynomials"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-04a44779d88713d2",
+    "potential_duplicates": [],
+    "title": "Maximal clamped-plate compliance under a variable bounded load"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c0643bf9063db1d7",
+    "potential_duplicates": [],
+    "title": "Does the fractional Laplacian recover all singular variation?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-2ec965c859cd9e86",
+    "potential_duplicates": [],
+    "title": "Sharp convex Pólya-functional bounds in dimensions three and higher"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-77b2868c38f7e109",
+    "potential_duplicates": [],
+    "title": "An asymptotic Courant bound for boundary nodal domains"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-0cb488710820db13",
+    "potential_duplicates": [],
+    "title": "Exponential decay for all amplitudes of a damped semilinear wave"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-e4e4bb9b12e27757",
+    "potential_duplicates": [],
+    "title": "Can a smooth boundary wavemaker extinguish every compactly supported KdV wave on the half-line?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d1c574b2c2839ef7",
+    "potential_duplicates": [],
+    "title": "Pólya–Szegő polygonal Faber–Krahn conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-2081e2dede8582b2",
+    "potential_duplicates": [],
+    "title": "Rayleigh's clamped-plate conjecture in higher dimensions"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-14f50c197cfb92f3",
+    "potential_duplicates": [],
+    "title": "The sharp ratio of the first two buckling eigenvalues"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-17414ac061981d19",
+    "potential_duplicates": [],
+    "title": "The spectral honeycomb conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d27427376e4445f0",
+    "potential_duplicates": [],
+    "title": "The regular-polygon Steklov conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-537d719ddbc67b20",
+    "potential_duplicates": [],
+    "title": "Lieb’s permanental dominance conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1b56df5eaec5e74a",
+    "potential_duplicates": [],
+    "title": "Chollet’s Hadamard-product permanent inequality"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a8f1c6c344102fa4",
+    "potential_duplicates": [],
+    "title": "Existence of NPT bound entanglement"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-9b25cdcf9c1634c8",
+    "potential_duplicates": [],
+    "title": "Are the standard quantum entropy inequalities complete?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-8829a23f5822e800",
+    "potential_duplicates": [],
+    "title": "Arveson–Douglas essential normality for homogeneous ideals"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f9e52ac61c60b2fd",
+    "potential_duplicates": [],
+    "title": "A strictly convex function on every simple manifold"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-aa70a7bf5ee26781",
+    "potential_duplicates": [],
+    "title": "Global regularity of the three-dimensional Navier–Stokes equations"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-06767dd90547e800",
+    "potential_duplicates": [],
+    "title": "Soliton resolution for bounded nonradial energy-critical waves"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-fd6c6283dcca96d6",
+    "potential_duplicates": [],
+    "title": "Boundary contact of the second nodal set in convex domains"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-0b5bf00544e75c61",
+    "potential_duplicates": [],
+    "title": "Continuous velocity of every sub-Riemannian length minimizer"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-29be82766f99e4e4",
+    "potential_duplicates": [],
+    "title": "Exact capacity of the binary deletion channel"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-88fc6ce682858e16",
+    "potential_duplicates": [],
+    "title": "Exclusion of coexistence for unequal Richardson growth rates"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d52c5191e5a92ad5",
+    "potential_duplicates": [],
+    "title": "Monotonicity of transport speed on Galton–Watson trees"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d118e4b39c758764",
+    "potential_duplicates": [],
+    "title": "Polynomial mixing of planar Ising dynamics with plus boundary"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-93694c3b568e0819",
+    "potential_duplicates": [],
+    "title": "The logarithmic correction to dilute Bose-gas energy"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-13166f2f8a383ccf",
+    "potential_duplicates": [],
+    "title": "Uniqueness of a boson star at every subcritical mass"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-326dd42a193240d5",
+    "potential_duplicates": [],
+    "title": "Néel order in the square-lattice spin-one-half antiferromagnet"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-925c88306570db6e",
+    "potential_duplicates": [],
+    "title": "Finite-time singularity formation for unconstrained Willmore flow"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-6b33482d05c2deba",
+    "potential_duplicates": [],
+    "title": "One cubic NLS trajectory with unbounded Sobolev norm"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-b5691d70bebc9d46",
+    "potential_duplicates": [],
+    "title": "Global finite-energy compressible flow at the diatomic exponent"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-891f5ed03e372adc",
+    "potential_duplicates": [],
+    "title": "The quadruple-bubble conjecture in three-dimensional space"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-e654187a4b0618bf",
+    "potential_duplicates": [],
+    "title": "Minimum volume of a three-dimensional body of constant width"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1434ac1687c6b6f5",
+    "potential_duplicates": [],
+    "title": "Existence of a flexible closed C² surface in three-space"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-59b7576773aee919",
+    "potential_duplicates": [],
+    "title": "Matheron’s covariogram uniqueness problem in three dimensions"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-acd7287a38c22069",
+    "potential_duplicates": [],
+    "title": "Rapid sampling of proper colorings at the ergodicity threshold"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-006b0b1100d216e6",
+    "potential_duplicates": [],
+    "title": "Positive recurrence of every weakly reversible stochastic reaction network"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-770f34700e1c8c03",
+    "potential_duplicates": [],
+    "title": "Gaussian fluctuations of the optimal Euclidean traveling-salesman tour"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-bdc0619ee0d82aaf",
+    "potential_duplicates": [],
+    "title": "The sharp savings from junctions in planar connection networks"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-b5887cdd07fab98a",
+    "potential_duplicates": [],
+    "title": "Optimal final-iterate rate for one-dimensional SGD with bounded unbiased gradients"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-daa77ad9ecbf7b5a",
+    "potential_duplicates": [],
+    "title": "Does entanglement-assisted capacity equal the Lovász bound?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-3e606e03f472f1e9",
+    "potential_duplicates": [],
+    "title": "Polynomial bounds for the graph diameter of polytopes"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-9dd25500fa6b8597",
+    "potential_duplicates": [],
+    "title": "Decidability of zeros in integer linear recurrences"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-ce7cfa8263c2d77a",
+    "potential_duplicates": [],
+    "title": "Global classical continuation in the chemotaxis-consumption system"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-44c9b6facb3d634f",
+    "potential_duplicates": [],
+    "title": "Aaronson–Ambainis influential-variable conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f9011f75245285bb",
+    "potential_duplicates": [],
+    "title": "The near-linear bound for planar halving lines"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-e9e023de4fbb93fd",
+    "potential_duplicates": [],
+    "title": "Finite-time Langmuir collapse for the three-dimensional Zakharov system"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a017a72c59cc033f",
+    "potential_duplicates": [],
+    "title": "Global classical solutions for repulsive relativistic Vlasov–Poisson"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-2e27ec1bdc4df885",
+    "potential_duplicates": [],
+    "title": "Global smooth evolution for the periodic De Gregorio equation"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-7ceedb874ae72a2a",
+    "potential_duplicates": [],
+    "title": "Existence of a nonaffine polynomial minimal graph"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-3efd4dfc4c64e75e",
+    "potential_duplicates": [],
+    "title": "Sharp gradient regularity for higher-dimensional p-Poisson equations"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-dba482d1cf1bdd6d",
+    "potential_duplicates": [],
+    "title": "Hexagonal optimality for Gaussian time-frequency sampling"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-e89b5c681f3cd19d",
+    "potential_duplicates": [],
+    "title": "Is the Brownian Lévy transformation ergodic?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-e92ce7e99c1591eb",
+    "potential_duplicates": [],
+    "title": "Linear-size equal-weight discretization of the L1 norm"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-931181824d408c25",
+    "potential_duplicates": [],
+    "title": "Identifying a distribution from its Gaussian-channel MMSE curve"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-6640c90e78b926e6",
+    "potential_duplicates": [],
+    "title": "Divisible point sets as unions of parallel lines"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a137795413a8b028",
+    "potential_duplicates": [],
+    "title": "Hunt's hypothesis for driftless subordinators"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-867afbd003bec132",
+    "potential_duplicates": [],
+    "title": "Does every closed topological four-manifold have a CW structure?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-99c8767a50254d5e",
+    "potential_duplicates": [],
+    "title": "Boundedness of second-order TGV denoising for bounded data"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-3972bfcd4dec0cf3",
+    "potential_duplicates": [],
+    "title": "Sharp local integrability of complex m-subharmonic functions"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d05edd1740a75c3e",
+    "potential_duplicates": [],
+    "title": "Maximal arclength of polynomial lemniscates in every degree"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-2150d2cb3ab5b2f8",
+    "potential_duplicates": [],
+    "title": "Real-rootedness of real powers of binomial coefficients"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f09b32dbe679eaaf",
+    "potential_duplicates": [],
+    "title": "Interior regularity of a single-pole pluricomplex Green function"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-5b946d2b8108280b",
+    "potential_duplicates": [],
+    "title": "Does a strict Laguerre inequality for every imaginary translate force real zeros?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a367463d3395a1c2",
+    "potential_duplicates": [],
+    "title": "Which zero, pole and one-point divisors can a meromorphic disk function realise?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-24d55a902d5bea39",
+    "potential_duplicates": [],
+    "title": "Brown–Shields cyclicity in the classical Dirichlet space"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-a2c7664bae33b4f9",
+    "potential_duplicates": [],
+    "title": "Characterize the Bloch-norm closure of bounded analytic functions"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-efd1381ba0265de0",
+    "potential_duplicates": [],
+    "title": "Uniqueness of free-time controlled transport in Eulerian form"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-0293012206dbfa29",
+    "potential_duplicates": [],
+    "title": "Does the silver exponent remain optimal when gradient steps may be negative?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-61c0e532b0b5e66f",
+    "potential_duplicates": [],
+    "title": "Global smoothness for critical Darcy electroconvection"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-6e896d1c0d0c2f23",
+    "potential_duplicates": [],
+    "title": "A planar compact set with full projections and a nowhere dense triple sum"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d39881ffa099cbfa",
+    "potential_duplicates": [],
+    "title": "The double-bubble conjecture in hyperbolic three-space"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-bc6b79210c386b0c",
+    "potential_duplicates": [],
+    "title": "What is the optimal power exponent for the four-corner Favard length?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1476e6c5e211ec98",
+    "potential_duplicates": [],
+    "title": "Do arbitrary Steiner symmetrization processes converge in shape?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c37e452d3da0fdd3",
+    "potential_duplicates": [],
+    "title": "Must every Reeb flow on a closed non-lens-space 3-manifold have infinitely many simple periodic orbits?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-9f2ec04a1fcee11a",
+    "potential_duplicates": [],
+    "title": "Can three positive minimal graphs have disjoint planar supports?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-7983d1a31d43cfb4",
+    "potential_duplicates": [],
+    "title": "Can every interior Neumann–Steklov eigenvalue pair be realized by a planar domain?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-5fe80bfc6bad8477",
+    "potential_duplicates": [],
+    "title": "Bartnik's cosmological splitting conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-30abde005fe1b6a2",
+    "potential_duplicates": [],
+    "title": "Uniform finite-ensemble accuracy under detectability"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-86350fe6acaf2dac",
+    "potential_duplicates": [],
+    "title": "Does a multivariate Riccati diffusion forget its initial covariance under common noise?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c3938de1c554f796",
+    "potential_duplicates": [],
+    "title": "Local reflexivity of the maximal operator space on bounded operators"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-f2f803ba3342e10c",
+    "potential_duplicates": [],
+    "title": "Does local reflexivity force exactness for a C*-algebra?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-dfc9f31e48757f2f",
+    "potential_duplicates": [],
+    "title": "Kahane's sublogarithmic Beurling–Helson conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d5442309e0a10e83",
+    "potential_duplicates": [],
+    "title": "Can the double-logarithmic loss be removed from the bilinear Hilbert transform's edge estimate?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-02a9ecab524016cf",
+    "potential_duplicates": [],
+    "title": "Does the infinite-variable Hardy space have a Schauder basis?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-99e11c87682d3aa4",
+    "potential_duplicates": [],
+    "title": "The sharp planar torsion-gradient constant and its optimizing domains"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-bcea9999d97a0248",
+    "potential_duplicates": [],
+    "title": "Mass conservation for critical fractional p-Laplacian diffusion"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-455601023785fa97",
+    "potential_duplicates": [],
+    "title": "Can ACF blow-up slopes vary while the interface normal stays fixed?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1ba33ffc1cdbffa7",
+    "potential_duplicates": [],
+    "title": "Power concavity of fractional torsion on convex domains"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-ec403d15434953ad",
+    "potential_duplicates": [],
+    "title": "Sharp disagreement probabilities for coherent forecasts with a fixed prior"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-d32163b88574cc86",
+    "potential_duplicates": [],
+    "title": "Which distance distributions with a density can a measured metric space realize?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-1fc98bbcd04573bd",
+    "potential_duplicates": [],
+    "title": "Can the weak-to-strong moment bound be uniform over finite $`\\ell_r`$ norms?"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-9e5780f79e25fd09",
+    "potential_duplicates": [],
+    "title": "Continuing stochastic Ricci flow through zero total area"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-c09ecc347af087a2",
+    "potential_duplicates": [],
+    "title": "The sharp curvature Schrödinger inequality for closed loops"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-8456f74f274927c7",
+    "potential_duplicates": [],
+    "title": "The Gell-Mann–Brueckner expansion for jellium in the thermodynamic limit"
   }
 ]

@@ -9,6 +9,161 @@ it is not the mathematical problem's original publication date.
 
 | Time (UTC) | Type | Problem ID | Mathematical problem | Record |
 |---|---|---|---|---|
+| 2026-12-24 10:26:15 | First indexed | `OMP-fe4bdcc5e317045d` | Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-fd6c6283dcca96d6` | Boundary contact of the second nodal set in convex domains | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f9e52ac61c60b2fd` | A strictly convex function on every simple manifold | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f9534dd36dfc1af3` | Does the standard Nelder–Mead method always converge on x²+y²? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f9445b80fc00df67` | Optimal nonlocal obstacle regularity with a minimally smooth obstacle | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f9011f75245285bb` | The near-linear bound for planar halving lines | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f7c25d09f2cb204a` | BFGS convergence for a quadratic plus an absolute value | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f768507024f80675` | Global quadratic reaction–diffusion systems with general transport noise | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f2f803ba3342e10c` | Does local reflexivity force exactness for a C*-algebra? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f0f123e643d17250` | Is the matrix-multiplication exponent two? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-f09b32dbe679eaaf` | Interior regularity of a single-pole pluricomplex Green function | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-efd1381ba0265de0` | Uniqueness of free-time controlled transport in Eulerian form | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-ecbd62df3be97688` | Sharp enstrophy-limited heat transport in two dimensions | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-ec403d15434953ad` | Sharp disagreement probabilities for coherent forecasts with a fixed prior | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-eba94cd77bfc5e06` | Multiplicity one at planar network singularities | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-e9e023de4fbb93fd` | Finite-time Langmuir collapse for the three-dimensional Zakharov system | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-e92ce7e99c1591eb` | Linear-size equal-weight discretization of the L1 norm | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-e89b5c681f3cd19d` | Is the Brownian Lévy transformation ergodic? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-e654187a4b0618bf` | Minimum volume of a three-dimensional body of constant width | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-e5922076f6f429e7` | Bareket's conjecture for simply connected planar domains | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-e4e4bb9b12e27757` | Can a smooth boundary wavemaker extinguish every compactly supported KdV wave on the half-line? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-e38c041fd3d3beb4` | Automatic conservation laws for renormalized nonlinear diffusion | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-dfc9f31e48757f2f` | Kahane's sublogarithmic Beurling–Helson conjecture | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-dcac5b438b7b0031` | A multimarginal Minty converse | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-dc9809f3e79068c7` | Uniqueness of the limiting shape at a network singularity | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-dba482d1cf1bdd6d` | Hexagonal optimality for Gaussian time-frequency sampling | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-daa77ad9ecbf7b5a` | Does entanglement-assisted capacity equal the Lovász bound? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d5442309e0a10e83` | Can the double-logarithmic loss be removed from the bilinear Hilbert transform's edge estimate? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d52c5191e5a92ad5` | Monotonicity of transport speed on Galton–Watson trees | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d39881ffa099cbfa` | The double-bubble conjecture in hyperbolic three-space | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d34222e7b1d10456` | Pathwise uniqueness at the three-quarter Hölder threshold | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d32163b88574cc86` | Which distance distributions with a density can a measured metric space realize? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d27427376e4445f0` | The regular-polygon Steklov conjecture | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d1c574b2c2839ef7` | Pólya–Szegő polygonal Faber–Krahn conjecture | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d118e4b39c758764` | Polynomial mixing of planar Ising dynamics with plus boundary | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-d05edd1740a75c3e` | Maximal arclength of polynomial lemniscates in every degree | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-cf821699018c132c` | Weak survival of the contact process on nonamenable Cayley graphs | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-ce7cfa8263c2d77a` | Global classical continuation in the chemotaxis-consumption system | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-cba0e7de2f3687d5` | Is there a uniform polynomial bound for three commuting contractions? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-cae58a5121912ce0` | Low-degree convergence of relaxed minimal-deformation surface elements | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c8c320c8262ad3bb` | A degree-two spectral gap for Brownian energy exchange | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c89a6c0a7460f462` | A diameter bound for diffusion to uniform equilibrium | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c3938de1c554f796` | Local reflexivity of the maximal operator space on bounded operators | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c37e452d3da0fdd3` | Must every Reeb flow on a closed non-lens-space 3-manifold have infinitely many simple periodic orbits? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c2cd9dce6e68cd80` | Unimodal connectivity by 2–3 and 3–2 Pachner moves | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c25b5502944bc2bc` | The sharp planar Pleijel constant | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c09ecc347af087a2` | The sharp curvature Schrödinger inequality for closed loops | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-c0643bf9063db1d7` | Does the fractional Laplacian recover all singular variation? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-bdc0619ee0d82aaf` | The sharp savings from junctions in planar connection networks | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-bcea9999d97a0248` | Mass conservation for critical fractional p-Laplacian diffusion | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-bc6b79210c386b0c` | What is the optimal power exponent for the four-corner Favard length? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-b97d1590ffa48118` | Intermediate-time recovery of the physical measure under deterministic rounding | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-b7a5ac5b2cdaea41` | Global attraction for complex-balanced reaction–diffusion with boundary equilibria | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-b79cf7fc5ab91b33` | A stationary isotropic gas of freely moving non-colliding disks | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-b6c9307063a3cd7e` | A limiting law for maximal persistence in random clique complexes | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-b5887cdd07fab98a` | Optimal final-iterate rate for one-dimensional SGD with bounded unbiased gradients | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-b5691d70bebc9d46` | Global finite-energy compressible flow at the diatomic exponent | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-b142f71905172a3e` | Uniqueness of all weak dual solutions of fractional porous-medium flow | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-acd7287a38c22069` | Rapid sampling of proper colorings at the ergodicity threshold | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-aa70a7bf5ee26781` | Global regularity of the three-dimensional Navier–Stokes equations | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a8f1c6c344102fa4` | Existence of NPT bound entanglement | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a86e357beda5fa70` | Self-sustained oscillations in the full voltage–conductance neuron equation | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a862d2738d93739a` | Are all totally integrable outer-length billiards ellipses? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a4adb2aef428ec53` | Polynomial anisotropic minimal graphs in dimensions four and five | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a367463d3395a1c2` | Which zero, pole and one-point divisors can a meromorphic disk function realise? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a2c7664bae33b4f9` | Characterize the Bloch-norm closure of bounded analytic functions | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a137795413a8b028` | Hunt's hypothesis for driftless subordinators | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-a017a72c59cc033f` | Global classical solutions for repulsive relativistic Vlasov–Poisson | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-9f2ec04a1fcee11a` | Can three positive minimal graphs have disjoint planar supports? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-9e5780f79e25fd09` | Continuing stochastic Ricci flow through zero total area | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-9dd25500fa6b8597` | Decidability of zeros in integer linear recurrences | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-9d46a9a97796743d` | Do nearest-point strata of finitely many convex sites have finitely many components? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-9b25cdcf9c1634c8` | Are the standard quantum entropy inequalities complete? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-99e11c87682d3aa4` | The sharp planar torsion-gradient constant and its optimizing domains | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-99c8767a50254d5e` | Boundedness of second-order TGV denoising for bounded data | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-93694c3b568e0819` | The logarithmic correction to dilute Bose-gas energy | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-931181824d408c25` | Identifying a distribution from its Gaussian-channel MMSE curve | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-925c88306570db6e` | Finite-time singularity formation for unconstrained Willmore flow | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-8f7bb3210360a740` | Optimal cubature error with small mixed smoothness | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-891f5ed03e372adc` | The quadruple-bubble conjecture in three-dimensional space | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-88fc6ce682858e16` | Exclusion of coexistence for unequal Richardson growth rates | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-8829a23f5822e800` | Arveson–Douglas essential normality for homogeneous ideals | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-867afbd003bec132` | Does every closed topological four-manifold have a CW structure? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-86350fe6acaf2dac` | Does a multivariate Riccati diffusion forget its initial covariance under common noise? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-8456f74f274927c7` | The Gell-Mann–Brueckner expansion for jellium in the thermodynamic limit | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-8403468f675d9f45` | Unbounded chromatic number of associahedron graphs | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-8241202c12f15a31` | Bressan's logarithmic lower bound on the cost of mixing | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-7ceedb874ae72a2a` | Existence of a nonaffine polynomial minimal graph | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-7b750717dd23eb49` | Positive metric entropy for billiards arbitrarily close to an ellipse | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-7983d1a31d43cfb4` | Can every interior Neumann–Steklov eigenvalue pair be realized by a planar domain? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-77b2868c38f7e109` | An asymptotic Courant bound for boundary nodal domains | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-770f34700e1c8c03` | Gaussian fluctuations of the optimal Euclidean traveling-salesman tour | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-74d74916d239ef8d` | Global convergence of the simple CRDT conformal-mapping iteration | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-7242f36eedfbc006` | The Weinstock inequality for convex domains in a sphere | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-6e896d1c0d0c2f23` | A planar compact set with full projections and a nowhere dense triple sum | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-6b33482d05c2deba` | One cubic NLS trajectory with unbounded Sobolev norm | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-686ae44c58620c57` | Global attraction for Wright-type delayed feedback | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-6640c90e78b926e6` | Divisible point sets as unions of parallel lines | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-6218ca2ddc4325c5` | The density conjecture for activated random walk on the square lattice | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-61e7128d50570a53` | Can bounded complementary components of balls be controlled uniformly under nonnegative Ricci curvature? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-61c0e532b0b5e66f` | Global smoothness for critical Darcy electroconvection | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-5fe80bfc6bad8477` | Bartnik's cosmological splitting conjecture | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-5f8c55cc0fb1dcf9` | Does Cameron–Martin coercivity ensure a strong posterior mode? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-5b946d2b8108280b` | Does a strict Laguerre inequality for every imaginary translate force real zeros? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-5b590c145dff9e4b` | Solenoidal injectivity of the geodesic ray transform on 2-tensors | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-5a42f5ccda10fed7` | The Robin eigenvalue ratio at fixed volume | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-59b7576773aee919` | Matheron’s covariogram uniqueness problem in three dimensions | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-537d719ddbc67b20` | Lieb’s permanental dominance conjecture | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-4e810bd18bc1f304` | Harmonic-prior predictive dominance with unknown variance | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-4608547bcc75e311` | Bourgain–Spencer accuracy for random elliptic media at finite contrast | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-455601023785fa97` | Can ACF blow-up slopes vary while the interface normal stays fixed? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-44c9b6facb3d634f` | Aaronson–Ambainis influential-variable conjecture | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-41efb7dc772b2541` | Does an indicator Gabor basis force tiling and spectrality? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-3ffff5e4fd13da70` | Deterministic pseudospectral shattering in nearly cubic time | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-3efd4dfc4c64e75e` | Sharp gradient regularity for higher-dimensional p-Poisson equations | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-3e606e03f472f1e9` | Polynomial bounds for the graph diameter of polytopes | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-3d1c55e476d93afc` | The sharp first Steklov eigenvalue with fixed boundary area | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-3972bfcd4dec0cf3` | Sharp local integrability of complex m-subharmonic functions | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-326dd42a193240d5` | Néel order in the square-lattice spin-one-half antiferromagnet | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-30abde005fe1b6a2` | Uniform finite-ensemble accuracy under detectability | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-2ed801e8959f977c` | Bounded weakening for constrained invertibility | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-2ec965c859cd9e86` | Sharp convex Pólya-functional bounds in dimensions three and higher | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-2e27ec1bdc4df885` | Global smooth evolution for the periodic De Gregorio equation | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-2a6860fcedf731c6` | Instantaneous spreading for fractional-pressure flow in several dimensions | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-29f5ffa02c315dfa` | Classifying Costas polynomials over extension fields | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-29be82766f99e4e4` | Exact capacity of the binary deletion channel | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-28a568348cb59e03` | Diagonal concavity for sums of elementary symmetric polynomials | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-27e3492c1470df97` | Whitney extension with a 2^D test threshold and single-exponential loss | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-24d55a902d5bea39` | Brown–Shields cyclicity in the classical Dirichlet space | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-242befc1ad1df087` | Minimax entropy estimation beyond two derivatives | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-2150d2cb3ab5b2f8` | Real-rootedness of real powers of binomial coefficients | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-2081e2dede8582b2` | Rayleigh's clamped-plate conjecture in higher dimensions | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1fc98bbcd04573bd` | Can the weak-to-strong moment bound be uniform over finite $`\ell_r`$ norms? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1bb231d6a29e3915` | Optimal stable manifold widths of Besov balls | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1ba33ffc1cdbffa7` | Power concavity of fractional torsion on convex domains | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1b56df5eaec5e74a` | Chollet’s Hadamard-product permanent inequality | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1b39b8ef623f4d8d` | Sharp uniform approximation widths for small mixed Hölder smoothness | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-17414ac061981d19` | The spectral honeycomb conjecture | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1616fa972ab13591` | Baur’s high-field disk conjecture for all higher eigenvalues | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-14f50c197cfb92f3` | The sharp ratio of the first two buckling eigenvalues | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1476e6c5e211ec98` | Do arbitrary Steiner symmetrization processes converge in shape? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-1434ac1687c6b6f5` | Existence of a flexible closed C² surface in three-space | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-13166f2f8a383ccf` | Uniqueness of a boson star at every subcritical mass | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-0fe1413d3010fb48` | Large-data global smoothness for the spatially inhomogeneous Boltzmann equation | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-0d55cc3aa2c6e9e3` | Classifying Gaussian models with rational maximum-likelihood estimators | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-0cb488710820db13` | Exponential decay for all amplitudes of a damped semilinear wave | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-0b5bf00544e75c61` | Continuous velocity of every sub-Riemannian length minimizer | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-0839fb8d42154a49` | Concentration of eikonal entropy production on jump curves | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-07a4bd4305d3a245` | An integrable weak gradient for the uncentered cube maximal function | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-06767dd90547e800` | Soliton resolution for bounded nonradial energy-critical waves | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-06049efde299df62` | Global uniqueness of fine-mesh semilinear Galerkin solutions | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-04a44779d88713d2` | Maximal clamped-plate compliance under a variable bounded load | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-02a9ecab524016cf` | Does the infinite-variable Hardy space have a Schauder basis? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-0293012206dbfa29` | Does the silver exponent remain optimal when gradient steps may be negative? | Indexed record |
+| 2026-12-24 10:26:15 | First indexed | `OMP-006b0b1100d216e6` | Positive recurrence of every weakly reversible stochastic reaction network | Indexed record |
 | 2026-11-08 10:25:09 | First indexed | `OMP-f6894cdfadc0aa67` | Finite-time singularities of the Chern–Ricci flow | Indexed record |
 | 2026-11-08 10:25:09 | First indexed | `OMP-e606c82518a7545f` | Real C¹,¹ regularity of complex Hessian obstacle envelopes | Indexed record |
 | 2026-11-08 10:25:09 | First indexed | `OMP-e1800e6587d3b659` | A sharp affine-modulus bound for harmonic homeomorphisms | Indexed record |
