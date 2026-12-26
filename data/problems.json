@@ -6572,5 +6572,17 @@
     "id": "OMP-8456f74f274927c7",
     "potential_duplicates": [],
     "title": "The Gell-Mann–Brueckner expansion for jellium in the thermodynamic limit"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-3186708e35b6f99a",
+    "potential_duplicates": [],
+    "title": "The polygonal Payne–Pólya–Weinberger ratio conjecture"
+  },
+  {
+    "canonical_status": "not_assessed",
+    "id": "OMP-69c7f6943569ca22",
+    "potential_duplicates": [],
+    "title": "Global null control of a heat equation with cubic growth"
   }
 ]

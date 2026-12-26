@@ -9,6 +9,8 @@ it is not the mathematical problem's original publication date.
 
 | Time (UTC) | Type | Problem ID | Mathematical problem | Record |
 |---|---|---|---|---|
+| 2026-12-26 10:03:05 | First indexed | `OMP-69c7f6943569ca22` | Global null control of a heat equation with cubic growth | Indexed record |
+| 2026-12-26 10:03:05 | First indexed | `OMP-3186708e35b6f99a` | The polygonal Payne–Pólya–Weinberger ratio conjecture | Indexed record |
 | 2026-12-24 10:26:15 | First indexed | `OMP-fe4bdcc5e317045d` | Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs? | Indexed record |
 | 2026-12-24 10:26:15 | First indexed | `OMP-fd6c6283dcca96d6` | Boundary contact of the second nodal set in convex domains | Indexed record |
 | 2026-12-24 10:26:15 | First indexed | `OMP-f9e52ac61c60b2fd` | A strictly convex function on every simple manifold | Indexed record |

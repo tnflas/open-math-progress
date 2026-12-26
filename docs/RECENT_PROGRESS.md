@@ -6,6 +6,8 @@ mathematical verification or a publication event.
 
 | Event time (UTC) | Event | Problem or contribution | Status | Source |
 |---|---|---|---|---|
+| 2026-12-26 10:03:05 | External status observation | Global null control of a heat equation with cubic growth | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/140-global-cubic-heat-null-control.md>) |
+| 2026-12-26 10:03:05 | External status observation | The polygonal Payne–Pólya–Weinberger ratio conjecture | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/019-polygonal-ppw.md>) |
 | 2026-12-24 10:26:15 | External status observation | Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs? | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/589-does-cyclic-monotonicity-imply-optimality-for-finite-borel-multi-marginal-costs.md>) |
 | 2026-12-24 10:26:15 | External status observation | Boundary contact of the second nodal set in convex domains | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/117-convex-higher-dimensional-payne.md>) |
 | 2026-12-24 10:26:15 | External status observation | A strictly convex function on every simple manifold | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/069-convex-function-on-simple-manifold.md>) |
@@ -104,5 +106,3 @@ mathematical verification or a publication event.
 | 2026-12-24 10:26:15 | External status observation | One cubic NLS trajectory with unbounded Sobolev norm | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/226-cubic-nls-unbounded-orbit.md>) |
 | 2026-12-24 10:26:15 | External status observation | Global attraction for Wright-type delayed feedback | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/322-generalized-wright-global-attraction.md>) |
 | 2026-12-24 10:26:15 | External status observation | Divisible point sets as unions of parallel lines | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/604-strong-cylinder.md>) |
-| 2026-12-24 10:26:15 | External status observation | The density conjecture for activated random walk on the square lattice | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/180-activated-random-walk-density.md>) |
-| 2026-12-24 10:26:15 | External status observation | Can bounded complementary components of balls be controlled uniformly under nonnegative Ricci curvature? | claimed_solved | [Original](<https://github.com/MColbrook/AIM/blob/main/problems/828-can-bounded-complementary-components-of-balls-be-controlled-uniformly-under-nonnegative-ricci-curvat.md>) |

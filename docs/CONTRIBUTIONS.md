@@ -8,6 +8,8 @@ necessarily paper submission or publication dates.
 
 | Time (UTC) | Time type | Problem | Contribution | Status | Source |
 |---|---|---|---|---|---|
+| 2026-12-26 10:03:05 | First observed | Global null control of a heat equation with cubic growth | Global null controllability claimed. Small-data theorem and conditional reduction checked. | claimed_solved | [Original record](<https://github.com/MColbrook/AIM/blob/main/problems/140-global-cubic-heat-null-control.md>) |
+| 2026-12-26 10:03:05 | First observed | The polygonal Payne–Pólya–Weinberger ratio conjecture | Full polygonal ratio bound claimed. Quadrilaterals verified. | claimed_solved | [Original record](<https://github.com/MColbrook/AIM/blob/main/problems/019-polygonal-ppw.md>) |
 | 2026-12-24 10:26:15 | First observed | Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs? | Nonoptimal cyclically monotone support for a bounded lower semicontinuous cost | claimed_solved | [Original record](<https://github.com/MColbrook/AIM/blob/main/problems/589-does-cyclic-monotonicity-imply-optimality-for-finite-borel-multi-marginal-costs.md>) |
 | 2026-12-24 10:26:15 | First observed | Boundary contact of the second nodal set in convex domains | Affirmative proof claimed | claimed_solved | [Original record](<https://github.com/MColbrook/AIM/blob/main/problems/117-convex-higher-dimensional-payne.md>) |
 | 2026-12-24 10:26:15 | First observed | A strictly convex function on every simple manifold | Counterexample claimed | claimed_solved | [Original record](<https://github.com/MColbrook/AIM/blob/main/problems/069-convex-function-on-simple-manifold.md>) |
